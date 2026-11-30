@@ -200,7 +200,7 @@ function App() {
                     type="submit"
                     disabled={loading || (ingredients.length === 0 && !input.trim())}
                 >
-                    {loading ? 'Searching...' : 'Search'}
+                    {loading ? 'Searching...' : 'Search cocktails'}
                 </button>
             </form>
             {atMax && (
