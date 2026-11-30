@@ -42,7 +42,7 @@ npm run dev
 
 ## Backend
 
-The app fetches cocktails from a separate service, [`cocktails.nodejs`](https://github.com/MachoBandido08/cocktails.nodejs) — an Express + SQLite API hosted on Render.
+The app fetches cocktails from a separate service, [`surprise-me-api`](https://github.com/MachoBandido08/surprise-me-api) — an Express + SQLite API hosted on Render.
 
 - **Endpoint:** `GET /drinks/:ingredients` where `:ingredients` is a comma-separated, URL-encoded list.
 - **Example:** `/drinks/tequila,triple%20sec` returns drinks ranked by how much of each you can make, annotated with `makeable` and `missing` fields.
