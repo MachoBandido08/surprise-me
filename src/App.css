@@ -587,7 +587,6 @@ body {
     );
 }
 
-
 .section-title {
     font-family: 'Luckiest Guy', cursive, sans-serif;
     font-size: clamp(1.55rem, 4.5vw, 2.05rem);
