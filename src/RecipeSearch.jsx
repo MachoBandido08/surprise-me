@@ -41,9 +41,13 @@ function RecipeSearch({apiUrl}) {
 
     return (
         <section className="recipe-search" aria-labelledby="recipe-search-title">
+            <div className="section-divider" aria-hidden="true" />
             <h2 id="recipe-search-title" className="section-title">
                 Find a recipe by name
             </h2>
+            <p className="section-subtitle">
+                Already know what you're craving? Look up any cocktail by name.
+            </p>
             <form className="search-bar" onSubmit={search}>
                 <div className="input-wrapper">
                     <input
