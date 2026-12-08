@@ -1,4 +1,4 @@
-import {PLACEHOLDER_IMG} from './placeholder.js'
+import {drinkIllustration} from './placeholder.js'
 
 // One cocktail: photo, name, instructions and ingredients. When the drink comes
 // from an ingredient search it also shows what the user is missing.
@@ -9,12 +9,12 @@ function DrinkCard({drink}) {
         <div className="cocktail-card">
             <img
                 className="cocktail-card-img"
-                src={drink.image_example || PLACEHOLDER_IMG}
+                src={drink.image_example || drinkIllustration(drink)}
                 alt={drink.name}
                 loading="lazy"
                 onError={(e) => {
                     e.currentTarget.onerror = null // avoid a loop if the fallback fails
-                    e.currentTarget.src = PLACEHOLDER_IMG
+                    e.currentTarget.src = drinkIllustration(drink)
                 }}
             />
             <div>
